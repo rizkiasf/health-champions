@@ -16,7 +16,7 @@ Health Champions adalah aplikasi Android untuk berlomba siapa yang paling banyak
 - Sinkronisasi sepenuhnya otomatis, tanpa tombol sinkron.
 
 ### Karakter berbulu 3D
-- 10 karakter plush berbulu yang bisa dipilih: Dino, Mimi si Kucing, Panda, Rubi si Rubah, Pingu si Penguin, Koko si Beruang, Momo si Hamster, Kala si Koala, Nara si Kelinci, dan Raka si Rakun — semuanya memakai sepatu lari.
+- 14 karakter plush berbulu yang bisa dipilih: Dino, Mimi si Kucing, Panda, Rubi si Rubah, Pingu si Penguin, Koko si Beruang, Momo si Hamster, Kala si Koala, Nara si Kelinci, Raka si Rakun, Oti si Berang-berang Pink, Milo si Kucing, Lala si Alpaka, dan Yuki si Rubah Salju — semuanya memakai sepatu lari.
 - Karakter diam dengan tenang dan bergerak sekali saat diketuk, ekspresinya berubah mengikuti keadaanmu.
 - Kumpulkan **poin** dari menambah teman dan peringkat harian, lalu tukar dengan karakter baru di **Shop**.
 
