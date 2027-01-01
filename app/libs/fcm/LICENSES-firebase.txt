@@ -1,0 +1,43 @@
+Dependensi Firebase Cloud Messaging v1.9 (build manual tanpa Gradle).
+Diunduh dari Google Maven (dl.google.com/dl/android/maven2) dan Maven Central;
+SHA-1 tiap berkas diverifikasi cocok dengan .sha1 resmi repositori saat unduh.
+Lisensi: Apache License 2.0 untuk Firebase/AndroidX/DataTransport;
+Google Play services tunduk pada Google APIs Terms of Service.
+javax.inject: Apache 2.0. error_prone_annotations: Apache 2.0.
+
+groupId artifactId version type bytes sha1
+com.google.firebase firebase-messaging 24.1.2 aar 148741 53297c3dff18cfe5538fc2db3c6af1094e6680fd
+com.google.firebase firebase-common 21.0.0 aar 116075 0e18024afd3371be7db91e00a28e36d3d2d0f144
+com.google.firebase firebase-common-ktx 21.0.0 aar 3177 332a03e56b0c03ac7ed3590fbd256bb307784288
+com.google.firebase firebase-components 18.0.0 aar 45720 bb3038eb5d7807378715a14e92745c387bdad239
+com.google.firebase firebase-datatransport 18.2.0 aar 5825 e1300ce0aa8bfca59bd1ebf007167a279ec3e239
+com.google.firebase firebase-encoders 17.0.0 jar 17847 26f52dc549c42575b155f8c720e84059ee600a85
+com.google.firebase firebase-encoders-json 18.0.0 aar 9223 96bb325983a231881f1e195ed9d713189f421dea
+com.google.firebase firebase-encoders-proto 16.0.0 jar 38980 a42d5fd83b96ae7b73a8617d29c94703e18c9992
+com.google.firebase firebase-iid-interop 17.1.0 aar 8426 a15abe6089504f291984e999e84745a4f3ee6440
+com.google.firebase firebase-installations 17.2.0 aar 58525 35dcca50378836565ed4967bb682bcad9758af13
+com.google.firebase firebase-installations-interop 17.1.1 aar 8166 0c7b5bf3ade22e81023cb90de2fa857016dfa441
+com.google.firebase firebase-measurement-connector 19.0.0 aar 10625 3f8a798ae1e716d98f5412e049476ce1df435d57
+com.google.android.datatransport transport-api 3.1.0 aar 8464 baaedf05b7d61114c4e46cdba296dee2f031895c
+com.google.android.datatransport transport-backend-cct 3.1.8 aar 35074 0cfd0b63e154b80207d36ef3199ae06c8fe088e5
+com.google.android.datatransport transport-runtime 3.1.8 aar 112298 5632cd0e73a5e28a50761beae0b999ca8a3d69ce
+com.google.android.gms play-services-base 18.1.0 aar 582829 2939711b0f56683f9acda65cc8797608055aa902
+com.google.android.gms play-services-basement 18.3.0 aar 403997 ac6d9f53fb09f9f0b6b2d3175a38d886e06bfccb
+com.google.android.gms play-services-tasks 18.1.0 aar 96788 09841a7984efd142b88e8563a5f99131f24e22e1
+com.google.android.gms play-services-cloud-messaging 17.2.0 aar 103747 388fac100c9074b38f67a1365c10fdbd2cb42b23
+com.google.android.gms play-services-stats 17.0.2 aar 14753 43b1c2623e3915d91c06ed1f95b042b390ecd498
+androidx.annotation annotation 1.5.0 jar 53348 857678d6b4ca7b28571ef7935c668bdb57e15027
+androidx.core core 1.13.1 aar 1270406 4606d420282fe1e5c8d5c4e647ec188e1045b7be
+androidx.collection collection 1.4.2 jar 37629 2ad0c1ecd2eb4f41883357a670a7d7ff8e359a90
+androidx.concurrent concurrent-futures 1.1.0 jar 25987 50b7fb98350d5f42a4e49704b03278542293ba48
+androidx.lifecycle lifecycle-common 2.6.2 jar 52314 10f354fdb64868baecd67128560c5a0d6312c495
+androidx.lifecycle lifecycle-runtime 2.6.2 aar 21738 f0ef27053faa89b3ec06c4f118cea0a15edde35b
+androidx.lifecycle lifecycle-livedata-core 2.6.2 aar 11345 23f66885a260f0a2cd6540927ea8795484afd2da
+androidx.lifecycle lifecycle-viewmodel 2.6.2 aar 39793 fa35bfdbbe0e7df1573e377cbdd15de35176141d
+androidx.arch.core core-common 2.2.0 jar 11657 5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3
+androidx.arch.core core-runtime 2.2.0 aar 7577 39705982680d78556b679ef9d5400d4f17509b0b
+androidx.versionedparcelable versionedparcelable 1.1.1 aar 31061 18e18071e7715679e0593c570217edeb5ca48b9e
+androidx.customview customview 1.1.0 aar 33346 0a030aaf64c5419a89f7d91a33755c4629a43471
+com.google.guava listenablefuture 1.0 jar 3149 c949a840a6acbc5268d088e47b04177bf90b3cad
+com.google.errorprone error_prone_annotations 2.26.0 jar 18988 c513866fd91bb46587500440a80fa943e95d12d9
+javax.inject javax.inject 1 jar 2497 6975da39a7040257bd51d21a231b76c915872d38

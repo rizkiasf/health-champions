@@ -1,0 +1,26 @@
+# Rahasia — jangan pernah commit
+google-services.json
+firebase-service-account.json
+*.keystore
+*.jks
+.env
+
+# Data pengguna / database
+backend/data/*.sqlite
+backend/data/*.sqlite-*
+backend/data/*.db
+backend/uploads/*
+!backend/uploads/.htaccess
+!backend/uploads/index.html
+
+# Hasil build (APK diterbitkan lewat Releases, bukan di repo)
+*.apk
+*.aab
+*.idsig
+build/
+out/
+
+# Sistem / editor
+.DS_Store
+.idea/
+*.iml
