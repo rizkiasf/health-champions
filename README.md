@@ -20,9 +20,15 @@ Health Champions adalah aplikasi Android untuk berlomba siapa yang paling banyak
 - Karakter diam dengan tenang dan bergerak sekali saat diketuk, ekspresinya berubah mengikuti keadaanmu.
 - Kumpulkan **poin** dari menambah teman dan peringkat harian, lalu tukar dengan karakter baru di **Shop**.
 
+![Karakter baru v1.18: Oti, Milo, Lala, Yuki](screenshots/karakter-baru.png)
+
 ### Teman dan chat
-- Tambah teman lewat kode undangan atau **scan QR** — cukup arahkan kamera ke QR temanmu.
+- Halaman **Teman** seperti aplikasi chat: daftar percakapan temanmu rapi dalam satu layar.
+- Tambah teman lewat kode undangan (ada di **Profil**) atau **scan QR** — cukup arahkan kamera ke QR temanmu.
 - **Chat live antar teman**: kirim teks, foto, dan stiker karakter dengan banyak ekspresi menggemaskan.
+- **Hapus pertemanan** lewat menu titik tiga di chat, dengan konfirmasi nama teman.
+
+![Halaman Teman seperti aplikasi chat](screenshots/teman.png)
 - Notifikasi pesan dan pengingat yang cepat lewat Firebase Cloud Messaging, dengan layanan latar belakang sebagai cadangan.
 
 ### Kebiasaan sehat lain
@@ -31,7 +37,7 @@ Health Champions adalah aplikasi Android untuk berlomba siapa yang paling banyak
 - **Tantangan mingguan** berhadiah poin dan **lencana pencapaian** yang bisa dikoleksi di Profil.
 
 ### Kartu bagikan
-- Satu ketuk menghasilkan kartu gambar peringkat yang rapi dan lucu — karaktermu bergaya sesuai peringkat, lengkap dengan langkah, jarak, kalori, dan daftar peringkat teman — siap dibagikan ke WhatsApp dan media sosial.
+- Satu ketuk menghasilkan kartu gambar yang rapi dan lucu — **langkah dan peringkatmu tampil menonjol**, karaktermu bergaya sesuai peringkat, lengkap dengan jarak, kalori, dan daftar peringkat teman — siap dibagikan ke WhatsApp dan media sosial.
 
 | Aktivitas | Profil | Pengaturan | Kartu Bagikan |
 |---|---|---|---|
@@ -44,7 +50,7 @@ APK terbaru tersedia di halaman **[Releases](../../releases)** repo ini.
 1. Buka halaman Releases, unduh berkas `HealthChampions-vX.Y.apk` versi terbaru.
 2. Ketuk berkas APK di HP untuk memasang. Karena aplikasi ini belum ada di Google Play Store, Android/Xiaomi akan menampilkan pemindaian keamanan dan peringatan aplikasi dari luar Play Store — itu wajar untuk APK yang dipasang langsung. Izinkan instal dari browser/file manager bila diminta, lalu pilih tetap pasang.
 3. Buka aplikasi dan izinkan **Aktivitas Fisik** saat diminta — izin ini yang membuat sensor langkah HP bisa dibaca.
-4. Daftar akun, pilih karaktermu, lalu ajak teman lewat kode undangan atau QR di menu Teman.
+4. Daftar akun, pilih karaktermu, lalu ajak teman lewat kode undangan di **Profil** atau scan QR.
 
 Update berikutnya juga diumumkan di dalam aplikasi; pasang APK baru menimpa versi lama, login dan datamu tetap aman. Jangan uninstall atau hapus data aplikasi bila tidak ingin kehilangan data lokal seperti poin.
 
@@ -57,9 +63,9 @@ Update berikutnya juga diumumkan di dalam aplikasi; pasang APK baru menimpa vers
 
 - **Beranda**: karaktermu, langkah hari ini, target, dan peringkat bersama teman. Ketuk karaktermu untuk melihatnya bergerak.
 - **Peringkat**: podium dan urutan lengkap hari ini.
-- **Teman**: tambah teman (kode/QR), chat, dan ingatkan teman yang tertinggal.
+- **Teman**: daftar chat seperti aplikasi pesan, tambah teman (kode undangan di Profil/scan QR), hapus pertemanan di menu titik tiga chat, dan ingatkan teman yang tertinggal.
 - **Aktivitas**: air minum, tidur, tantangan mingguan, dan lencana.
-- **Profil**: poin, Shop karakter, pilih karakter, dan tombol Pengaturan.
+- **Profil**: kode undanganmu, poin, Shop karakter, pilih karakter, dan tombol Pengaturan.
 - Login cukup sekali — sesi tersimpan sampai kamu menekan Logout.
 
 ## Teknologi
