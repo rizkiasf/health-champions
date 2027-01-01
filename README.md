@@ -88,3 +88,13 @@ Masukan dan laporan bug sangat diterima lewat Issues repo ini — sertakan versi
 Hak Cipta (c) 2027 Rizki Ashari. Seluruh hak dilindungi.
 
 Repo ini berlisensi proprietari, bukan open source. Kode dan asetnya boleh dilihat untuk belajar dan portofolio, dan aplikasinya boleh diunduh dari halaman Releases untuk dipakai pribadi. Menyalin, mengubah, mendistribusikan, atau memakai kode, aset, karakter, maupun nama Health Champions untuk keperluan lain — apalagi komersial — memerlukan izin tertulis dari pemilik. Ketentuan lengkapnya ada di berkas [LICENSE](LICENSE). Perangkat lunak pihak ketiga di repo ini (Firebase, ZXing, font Nunito) tetap tunduk pada lisensi masing-masing.
+
+## Jajan Kopi
+
+Health Champions gratis dipakai. Kalau aplikasi ini membantumu lebih rajin bergerak dan kamu ingin ikut mendukung pengembangannya, kamu boleh mentraktir kopi untuk pengembang lewat QRIS di bawah ini, seikhlasnya.
+
+![QRIS Nearu Shop](qris-nearu-shop.png)
+
+Scan pakai aplikasi pembayaran apa saja yang mendukung QRIS (DANA, OVO, GoPay, m-banking, dan lainnya), lalu isi nominal sesukamu. Pastikan nama penerima yang muncul adalah **Nearu Shop** sebelum membayar.
+
+Terima kasih banyak atas dukungannya. Setiap jajan kopi yang masuk dipakai untuk mengembangkan Health Champions, misalnya biaya server dan waktu pengembangan fitur baru.
